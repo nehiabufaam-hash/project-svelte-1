@@ -1,12 +1,18 @@
 <script>
-    let person = $state({
+    let person = $state.raw({
         firstName: "",
         lastName: ""
     })
-    let greeting = $state("")
+    let firstName = $state("")
+    let lastName = $state("")
+   
 
     function sayHello() {
-        greeting = `Hello ${person.firstName} ${person.lastName}`
+        person = {
+            firstName: firstName,
+            lastName: lastName
+
+        }
     }
 </script>
 
@@ -14,5 +20,5 @@
     <input type="text" bind:value={person.firstName} placeholder="First Name"> <br/>
     <input type="text" bind:value={person.lastName} placeholder="Last Name"> <br/>
     <button onclick={sayHello}>Say Hello</button>
-    <h1>{greeting}</h1>
+    <h1>Hello {person.firstName} {person.lastName}</h1>
      </div>

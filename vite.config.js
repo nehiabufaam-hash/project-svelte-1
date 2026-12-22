@@ -9,7 +9,8 @@ export default defineConfig({
       input: {
         index: 'index.html',
         counter: 'counter.html',
-        say_hello: 'say-hello.html'
+        say_hello: 'say-hello.html',
+        global_counter: 'global-counter.html',
       }
     }
   }
