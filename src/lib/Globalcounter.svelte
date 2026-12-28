@@ -7,4 +7,4 @@
     }
 </script>
 
-<button> onclick=increment<i></i> : {counter.count} </button>
+<button onclick={increment}>Increment: {counter.count}</button>
