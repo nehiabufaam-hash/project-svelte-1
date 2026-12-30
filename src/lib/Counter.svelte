@@ -12,7 +12,7 @@
   })
 
   function increment() {
-    count.push(22)
+    count.push(1)
   }
 
   $inspect(count).with((type, values) => {
@@ -20,5 +20,8 @@
   })
 </script>
 
-<h1>{count.join(" + ") || "0"} = {total}</h1>
+<h1 style:color={total % 2 === 0 ? 'red' : 'blue'}>{count.join(" + ") } = {total}</h1>
+
+
 <button onclick={increment}>Increment</button>
+
